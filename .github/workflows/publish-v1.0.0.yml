@@ -1,0 +1,25 @@
+name: Publish PXIO Scanner v1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-v1.0.0.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Retrieve verified build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 47484412743 --repo "$GITHUB_REPOSITORY" --name PXIO-Scanner-signed --dir release
+          cd release
+          sha256sum -c PXIO-Scanner.apk.sha256
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 release/PXIO-Scanner.apk release/PXIO-Scanner.apk.sha256 --repo "$GITHUB_REPOSITORY" --target 3814ebfaf62bc631b167208e2bcbce2a88ceb05b --title "PXIO Scanner v1.0.0" --notes "Initial Android release. Signed APK and SHA-256 checksum. Device testing has not yet been confirmed."
