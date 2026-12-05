@@ -31,12 +31,14 @@ jobs:
           test -n "$KEYSTORE_BASE64"
           test -n "$STORE_PASSWORD"
           test -n "$KEY_ALIAS"
-          test -n "$KEY_PASSWORD"
           export KEYSTORE_PATH="$RUNNER_TEMP/pxio-scanner.jks"
           trap 'rm -f "$KEYSTORE_PATH"' EXIT
           umask 077
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
           unset KEYSTORE_BASE64
+          export KEY_PASSWORD="$STORE_PASSWORD"
+          keytool -certreq -storetype JKS -keystore "$KEYSTORE_PATH" -alias "$KEY_ALIAS" -storepass:env STORE_PASSWORD -keypass:env KEY_PASSWORD -file "$RUNNER_TEMP/scanner-check.csr"
+          rm -f "$RUNNER_TEMP/scanner-check.csr"
           bash gradlew :app:assembleRelease --no-daemon --no-configuration-cache
       - name: Verify APK
         run: |
