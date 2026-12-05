@@ -1,8 +1,5 @@
 name: Publish PXIO Scanner v1.0.0
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/publish-v1.0.0.yml']
   workflow_dispatch:
 permissions:
   contents: write
