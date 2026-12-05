@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">PXIO Scanner</string>
+
+    <!-- Navigation -->
+    <string name="nav_camera">Camera</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_title">Camera Access Needed</string>
+    <string name="permission_camera_body">PXIO Scanner processes all photos and codes locally on your device. Grant camera access to take photos and scan QR or product barcodes.</string>
+    <string name="permission_camera_button">Allow Camera</string>
+    <string name="permission_settings_button">Open App Settings</string>
+    <string name="permission_gallery_alt_hint">You can still scan codes from gallery images without camera access.</string>
+
+    <!-- Camera Screen -->
+    <string name="camera_title">Camera</string>
+    <string name="camera_capture_cd">Capture high-resolution photo</string>
+    <string name="camera_switch_lens_cd">Switch front or back camera</string>
+    <string name="camera_torch_on_cd">Turn flashlight off</string>
+    <string name="camera_torch_off_cd">Turn flashlight on</string>
+    <string name="camera_grid_toggle_cd">Toggle composition grid</string>
+    <string name="camera_last_photo_cd">Preview last captured photo</string>
+    <string name="camera_photo_saved">Photo saved to Gallery (Pictures/PXIO Scanner)</string>
+    <string name="camera_photo_error">Could not save photo: %1$s</string>
+    <string name="camera_zoom_label">%1$.1fx</string>
+    <string name="camera_focus_hint">Tap anywhere to focus</string>
+    <string name="camera_res_badge">MAX RES</string>
+    <string name="camera_preview_title">Captured Photo</string>
+    <string name="camera_preview_share">Share Photo</string>
+    <string name="camera_preview_close">Close</string>
+
+    <!-- Scanner Screen -->
+    <string name="scanner_title">QR &amp; Barcode</string>
+    <string name="scanner_subtitle">Point at any QR code or product barcode</string>
+    <string name="scanner_gallery_button">Scan Image</string>
+    <string name="scanner_gallery_button_cd">Scan code from gallery image</string>
+    <string name="scanner_decoding_gallery">Analyzing image locally…</string>
+    <string name="scanner_no_code_found">No QR code or barcode detected in that image.</string>
+    <string name="scanner_paused">Scanner paused</string>
+    <string name="scanner_resume">Resume Scan</string>
+    <string name="scanner_source_camera">Camera</string>
+    <string name="scanner_source_gallery">Gallery</string>
+
+    <!-- Result Sheet & Actions -->
+    <string name="result_detected_title">Code Detected</string>
+    <string name="result_copy">Copy</string>
+    <string name="result_copied">Copied to clipboard</string>
+    <string name="result_share">Share</string>
+    <string name="result_open_link">Open Link</string>
+    <string name="result_scan_again">Scan Another</string>
+    <string name="result_close">Close</string>
+
+    <!-- Code Types & Formats -->
+    <string name="type_url">Web Link</string>
+    <string name="type_product">Product Barcode</string>
+    <string name="type_wifi">Wi-Fi Network</string>
+    <string name="type_contact">Contact Card</string>
+    <string name="type_email">Email Address</string>
+    <string name="type_phone">Phone Number</string>
+    <string name="type_sms">SMS Message</string>
+    <string name="type_geo">Coordinates</string>
+    <string name="type_text">Plain Text</string>
+
+    <!-- Link Confirmation Dialog -->
+    <string name="link_confirm_title">Open External Link?</string>
+    <string name="link_confirm_body">Verify this destination before opening it in your browser:</string>
+    <string name="link_confirm_domain_label">Domain: %1$s</string>
+    <string name="link_confirm_cancel">Cancel</string>
+    <string name="link_confirm_open">Open Link</string>
+    <string name="link_open_error">No app available to open this link.</string>
+
+    <!-- History Screen -->
+    <string name="history_title">History</string>
+    <string name="history_search_hint">Search codes, products, links…</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_clear_confirm_title">Clear Scan History?</string>
+    <string name="history_clear_confirm_body">This will permanently remove all saved scans from this device.</string>
+    <string name="history_clear_confirm_button">Clear All</string>
+    <string name="history_cancel">Cancel</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_qr">QR Codes</string>
+    <string name="history_filter_barcode">Barcodes</string>
+    <string name="history_filter_links">Links</string>
+    <string name="history_empty_title">No Scans Yet</string>
+    <string name="history_empty_body">Codes you scan with the camera or import from your gallery will appear here with date and time.</string>
+    <string name="history_no_matches_title">No Matching Scans</string>
+    <string name="history_no_matches_body">Try another search query or filter.</string>
+    <string name="history_delete_cd">Delete scan entry</string>
+    <string name="history_count_label">%1$d saved</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_es">Español</string>
+
+    <string name="settings_scanner_section">Scanner &amp; Safety</string>
+    <string name="settings_confirm_links_title">Confirm before opening links</string>
+    <string name="settings_confirm_links_desc">Always show URL preview dialog before launching external links</string>
+    <string name="settings_auto_copy_title">Auto-copy scanned codes</string>
+    <string name="settings_auto_copy_desc">Copy decoded text to clipboard automatically on scan</string>
+    <string name="settings_haptics_title">Haptic feedback</string>
+    <string name="settings_haptics_desc">Subtle vibration when a code is captured or photo is taken</string>
+    <string name="settings_save_history_title">Save scan history</string>
+    <string name="settings_save_history_desc">Store scanned QR codes and barcodes locally on this device</string>
+
+    <string name="settings_data_section">Data &amp; Privacy</string>
+    <string name="settings_privacy_title">100% Offline &amp; Private</string>
+    <string name="settings_privacy_desc">No ads, no user accounts, no external servers, and zero data collection. All image and barcode processing happens strictly on your device.</string>
+    <string name="settings_clear_history_title">Clear scan history</string>
+    <string name="settings_clear_history_desc">Remove all locally stored scan records</string>
+    <string name="settings_history_cleared">Scan history cleared</string>
+    <string name="settings_version_label">PXIO Scanner • v%1$s</string>
+</resources>

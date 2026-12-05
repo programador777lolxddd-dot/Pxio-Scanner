@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">PXIO Scanner</string>
+
+    <!-- Navigation -->
+    <string name="nav_camera">Cámara</string>
+    <string name="nav_scanner">Escáner</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_title">Acceso a la cámara requerido</string>
+    <string name="permission_camera_body">PXIO Scanner procesa todas las fotos y códigos de forma local en tu dispositivo. Concede acceso a la cámara para tomar fotografías y escanear códigos QR o de barras.</string>
+    <string name="permission_camera_button">Permitir cámara</string>
+    <string name="permission_settings_button">Abrir ajustes de la app</string>
+    <string name="permission_gallery_alt_hint">También puedes escanear códigos desde imágenes de tu galería sin usar la cámara.</string>
+
+    <!-- Camera Screen -->
+    <string name="camera_title">Cámara</string>
+    <string name="camera_capture_cd">Tomar fotografía en alta resolución</string>
+    <string name="camera_switch_lens_cd">Cambiar entre cámara frontal y trasera</string>
+    <string name="camera_torch_on_cd">Apagar linterna</string>
+    <string name="camera_torch_off_cd">Encender linterna</string>
+    <string name="camera_grid_toggle_cd">Mostrar u ocultar cuadrícula</string>
+    <string name="camera_last_photo_cd">Ver última fotografía capturada</string>
+    <string name="camera_photo_saved">Fotografía guardada en la galería (Pictures/PXIO Scanner)</string>
+    <string name="camera_photo_error">No se pudo guardar la foto: %1$s</string>
+    <string name="camera_zoom_label">%1$.1fx</string>
+    <string name="camera_focus_hint">Toca cualquier punto para enfocar</string>
+    <string name="camera_res_badge">ALTA RES</string>
+    <string name="camera_preview_title">Fotografía capturada</string>
+    <string name="camera_preview_share">Compartir foto</string>
+    <string name="camera_preview_close">Cerrar</string>
+
+    <!-- Scanner Screen -->
+    <string name="scanner_title">QR y Códigos</string>
+    <string name="scanner_subtitle">Apunta a un código QR o código de barras</string>
+    <string name="scanner_gallery_button">Desde galería</string>
+    <string name="scanner_gallery_button_cd">Escanear código desde imagen de galería</string>
+    <string name="scanner_decoding_gallery">Analizando imagen localmente…</string>
+    <string name="scanner_no_code_found">No se detectó ningún código QR ni de barras en esa imagen.</string>
+    <string name="scanner_paused">Escáner en pausa</string>
+    <string name="scanner_resume">Reanudar escaneo</string>
+    <string name="scanner_source_camera">Cámara</string>
+    <string name="scanner_source_gallery">Galería</string>
+
+    <!-- Result Sheet & Actions -->
+    <string name="result_detected_title">Código detectado</string>
+    <string name="result_copy">Copiar</string>
+    <string name="result_copied">Copiado al portapapeles</string>
+    <string name="result_share">Compartir</string>
+    <string name="result_open_link">Abrir enlace</string>
+    <string name="result_scan_again">Escanear otro</string>
+    <string name="result_close">Cerrar</string>
+
+    <!-- Code Types & Formats -->
+    <string name="type_url">Enlace web</string>
+    <string name="type_product">Código de producto</string>
+    <string name="type_wifi">Red Wi-Fi</string>
+    <string name="type_contact">Contacto</string>
+    <string name="type_email">Correo electrónico</string>
+    <string name="type_phone">Teléfono</string>
+    <string name="type_sms">Mensaje SMS</string>
+    <string name="type_geo">Coordenadas</string>
+    <string name="type_text">Texto</string>
+
+    <!-- Link Confirmation Dialog -->
+    <string name="link_confirm_title">¿Abrir enlace externo?</string>
+    <string name="link_confirm_body">Verifica el destino antes de abrirlo en tu navegador:</string>
+    <string name="link_confirm_domain_label">Dominio: %1$s</string>
+    <string name="link_confirm_cancel">Cancelar</string>
+    <string name="link_confirm_open">Abrir enlace</string>
+    <string name="link_open_error">No hay ninguna aplicación disponible para abrir este enlace.</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Historial</string>
+    <string name="history_search_hint">Buscar códigos, productos, enlaces…</string>
+    <string name="history_clear_all">Borrar todo</string>
+    <string name="history_clear_confirm_title">¿Borrar el historial?</string>
+    <string name="history_clear_confirm_body">Se eliminarán permanentemente todos los escaneos guardados en este dispositivo.</string>
+    <string name="history_clear_confirm_button">Borrar todo</string>
+    <string name="history_cancel">Cancelar</string>
+    <string name="history_filter_all">Todos</string>
+    <string name="history_filter_qr">Códigos QR</string>
+    <string name="history_filter_barcode">Barras</string>
+    <string name="history_filter_links">Enlaces</string>
+    <string name="history_empty_title">Sin escaneos todavía</string>
+    <string name="history_empty_body">Los códigos que escanees con la cámara o desde tu galería aparecerán aquí con fecha y hora.</string>
+    <string name="history_no_matches_title">Sin coincidencias</string>
+    <string name="history_no_matches_body">Prueba con otra búsqueda o filtro.</string>
+    <string name="history_delete_cd">Eliminar registro</string>
+    <string name="history_count_label">%1$d guardados</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance_section">Apariencia</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_language_title">Idioma</string>
+    <string name="settings_language_system">Sistema</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_es">Español</string>
+
+    <string name="settings_scanner_section">Escáner y seguridad</string>
+    <string name="settings_confirm_links_title">Confirmar antes de abrir enlaces</string>
+    <string name="settings_confirm_links_desc">Mostrar confirmación con la URL antes de abrir enlaces externos</string>
+    <string name="settings_auto_copy_title">Copiar códigos automáticamente</string>
+    <string name="settings_auto_copy_desc">Copia el texto detectado al portapapeles al instante</string>
+    <string name="settings_haptics_title">Respuesta háptica</string>
+    <string name="settings_haptics_desc">Vibración sutil al detectar un código o tomar una foto</string>
+    <string name="settings_save_history_title">Guardar historial</string>
+    <string name="settings_save_history_desc">Almacena los códigos escaneados localmente en este dispositivo</string>
+
+    <string name="settings_data_section">Datos y privacidad</string>
+    <string name="settings_privacy_title">100% Offline y Privado</string>
+    <string name="settings_privacy_desc">Sin publicidad, sin cuentas de usuario, sin servidores externos y sin recopilación de datos. Todo el procesamiento ocurre en tu dispositivo.</string>
+    <string name="settings_clear_history_title">Borrar historial de escaneos</string>
+    <string name="settings_clear_history_desc">Elimina todos los registros guardados localmente</string>
+    <string name="settings_history_cleared">Historial eliminado</string>
+    <string name="settings_version_label">PXIO Scanner • v%1$s</string>
+</resources>

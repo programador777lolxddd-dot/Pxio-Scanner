@@ -1,0 +1,6 @@
+{
+  "name": "PXIO Scanner",
+  "description": "Offline camera, QR code, and product barcode scanner with Liquid Glass design, gallery photo scanning, and local history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
