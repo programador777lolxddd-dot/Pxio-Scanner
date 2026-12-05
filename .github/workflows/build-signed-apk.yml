@@ -14,9 +14,11 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - name: Install SDK
+      - name: Locate Android SDK tools
         run: |
-          sdkmanager "platforms;android-36.1" "build-tools;36.0.0"
+          SDK_MANAGER="$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)"
+          test -n "$SDK_MANAGER"
+          "$SDK_MANAGER" "platforms;android-36.1" "build-tools;36.0.0"
       - uses: gradle/actions/setup-gradle@v5
       - name: Build signed release
         env:
