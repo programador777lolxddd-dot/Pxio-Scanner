@@ -1,0 +1,25 @@
+name: Publish PXIO Scanner v1.0.1
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-v1.0.1.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Retrieve verified build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 47493303364 --repo "$GITHUB_REPOSITORY" --name PXIO-Scanner-signed --dir release
+          cd release
+          sha256sum -c PXIO-Scanner.apk.sha256
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.1 release/PXIO-Scanner.apk release/PXIO-Scanner.apk.sha256 --repo "$GITHUB_REPOSITORY" --target 12cc5958e039b7b257a1aba1002f9f02f24b3025 --title "PXIO Scanner v1.0.1" --notes "Added app logo to settings, updated launcher icon and refined launcher background. Signed APK and SHA-256 checksum."
