@@ -2,6 +2,9 @@ name: Build signed APK
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '.github/workflows/publish-*.yml'
+      - '.github/workflows/android-release.yml'
   workflow_dispatch:
 permissions:
   contents: read
